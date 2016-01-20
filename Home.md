@@ -10,8 +10,6 @@ Welcome to the training_session wiki!
 [Tästä toiselle sivulle](tokasivu)
 
 
-![](http://www.geo-lehti.fi/thumbs/full/05/69/00/sika-6905.jpg)
-
 
 * moi moi moi
 * moi moi moi
