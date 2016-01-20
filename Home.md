@@ -6,6 +6,15 @@ Welcome to the training_session wiki!
 
 ![](https://openclipart.org/image/300px/svg_to_png/997/salvor-cat.png&disposition=attachment)
 
+| eka | toka | kolmas | neljäs |
+|:--:|:--:|:--:|:--:|
+| a |b |c  | d  |
+| a |b |c  | d  |
+| a |b |c  | d  |
+| a |b |c  | d  |
+
+
+
 
 [Tästä toiselle sivulle](tokasivu)
 
