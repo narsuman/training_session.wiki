@@ -8,9 +8,9 @@ Welcome to the training_session wiki!
 
 | eka | toka | kolmas | neljäs |
 |:--:|:--:|:--:|:--:|
-| a |b |c  | d  |
-| a |b |c  | d  |
-| a |b |c  | d  |
+| a |b |c  | [Tästä toiselle sivulle](tokasivu)  |
+| a |b |c  | [Tästä sian luo](sika)  |
+| a |b |c  |  [Tästä kissan luo](kissa)   |
 | a |b |c  | d  |
 
 
