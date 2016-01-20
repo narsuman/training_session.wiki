@@ -7,7 +7,7 @@ Welcome to the training_session wiki!
 ![](https://openclipart.org/image/300px/svg_to_png/997/salvor-cat.png&disposition=attachment)
 
 | eka | toka | kolmas | neljäs |
-|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--|:--|
 | a |b |c  | [Tästä toiselle sivulle](tokasivu)  |
 | a |b |c  | [Tästä sian luo](sika)  |
 | a |b |c  |  [Tästä kissan luo](kissa)   |
