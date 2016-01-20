@@ -1,4 +1,4 @@
-* sika
+* [Tästä pääset sian luo](sika)
 * kissa 
 * lammas
 
