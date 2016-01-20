@@ -7,7 +7,7 @@ Welcome to the training_session wiki!
 ![](https://openclipart.org/image/300px/svg_to_png/997/salvor-cat.png&disposition=attachment)
 
 
-http://www.geo-lehti.fi/thumbs/full/05/69/00/sika-6905.jpg
+![](http://www.geo-lehti.fi/thumbs/full/05/69/00/sika-6905.jpg)
 
 
 * moi moi moi
