@@ -4,6 +4,8 @@ Welcome to the training_session wiki!
 ## moi moi moi
 ### moi moi moi
 
+![](https://openclipart.org/image/300px/svg_to_png/997/salvor-cat.png&disposition=attachment)
+
 
 * moi moi moi
 * moi moi moi
