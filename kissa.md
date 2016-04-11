@@ -28,5 +28,5 @@
 | Santeri Tapanen |IIO14S2 | 04-04-2016 | GAME + EMB + DB |
 | Toivo Veikko Mustonen | IIO13S1 | 01-03-2016 | EMB + DB + BE + CODE | OK |
 | Joutulainen Teemu | TTV15S1 | 04-04-2016 | CYB + TEST | 
-| Pohjola Ville | IIT14S2 | 08-04-2016 | SER + CODE + DB | 
-| Laakso Visa | IIT14S2 | 08-04-2016 | CYB + SER + CODE +DB |
+| Pohjola Ville | IIT14S2 | 08-04-2016 | SER + CODE + DB | OK | 
+| Laakso Visa | IIT14S2 | 08-04-2016 | CYB + SER + CODE +DB | OK |
