@@ -20,8 +20,8 @@
 | Mikko Viilos | IIT14S1 | 05-04-2016 | NET + CODE? + TEST | OK |
 | Roozbeh Negahban | IIT13S2 | 05-04-2016 | NET + DB + WEB |
 | Lauri Kauhanen | IIO14S2 | 05-04-2016 | DB + AUT +  CYB |
-| Harri Jäntti | IIT14S1 | 05-04-2016 | NET + TEST  |
-| Pöyhönen Jaakko  |TVT15V3 | 05-04-2016 | GAME + CODE |
+| Harri Jäntti | IIT14S1 | 05-04-2016 | NET + TEST  | - |
+| Pöyhönen Jaakko  |TVT15V3 | 05-04-2016 | GAME + CODE | OK |
 | Martikainen Sergey | TTV15S6 | 04-04-2016 | CYB + TEST + NET  | OK | 
 | Jarkko Pajuniemi | IIT13S1 | 05-04-2016 | NET + CYB + TEST |
 | Janne Kuukkanen | IIO13S1 | 29-03-2016 | GM + DB + W + MOB | OK |
