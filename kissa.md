@@ -3,7 +3,7 @@
 | Sami Autio | IIO14S1 | 01-04-2016 | DB! + BE + ZOO + CODE | OK | BACKEND |
 | Lauri Mäkinen | IIO14S1 | 01-04-2016 | EMB + BE + DB + SOME | OK | PM |
 | Olli Nissinen | IIO14S1 |  04-04-2016 | CODE +  | OK | FULLSTACK |
-| Ruben Laube-Pohto | IIO14S2 | 01-04-2016 | FRONT + WEB + TEST + CODE + TEST | OK | | FRONT |
+| Ruben Laube-Pohto | IIO14S2 | 01-04-2016 | FRONT + WEB + TEST + CODE + TEST | OK | FRONT |
 | Emmi Kantalainen | IDM14S1 | 23-03-2016 | W + VID + GRAP + | OK | MEDIA + GAME |
 | Pedro Pekkanen | IDM14S1 | 23-03-2016 | W + VID + CODE +  | OK |  MEDIA + GAME |
 | Sanna Räisänen | IIO14S1 | 29-03-2016 | W + DB + GM + GR + AUD + MOB | OK | BACKEND |
