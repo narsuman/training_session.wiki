@@ -15,6 +15,7 @@
 | Pöyhönen Jaakko  |TVT15V3 | 05-04-2016 | GAME + CODE | OK |
 | Pohjola Ville | IIT14S2 | 08-04-2016 | SER + CODE + DB | OK | 
 | Laakso Visa | IIT14S2 | 08-04-2016 | CYB + SER + CODE +DB | OK |
+| Olli Syrjäläinen | IDM14S1 | 23-03-2016 | W + VID + CSS + | OK |
 
 Listalla...
 
@@ -24,7 +25,7 @@ Listalla...
 | Vesa Kivistö | IIO14S2 | 04-04-2016 | CODE + EMB + AUT |
 | Juha Matti Kokkonen | IIO14S2 | 04-04-2016 | DB + WEB + GAME |
 | Timo Saukonoja | IIO14S2 | 29-03-2016 | W + DB + UI + MOB |
-| Olli Syrjäläinen | IDM14S1 | 23-03-2016 | W + VID + CSS + |
+
 | Lauri Korte | IIO14S2 | 04-04-2016 | WEB + GAME + UI + |
 | Antti Mäkelä | IIO14S2 | 04-04-2016 | GAME + EMB  |
 | Juho Nissi | IIO14S2 | 06-04-2016 | GAME + EMB? + CODE + TEST + VID |
