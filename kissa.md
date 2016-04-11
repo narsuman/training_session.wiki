@@ -10,8 +10,8 @@
 | Eppu Heilimo | IIO14S2 | 04-04-2016 | GAME + CODE + EMB | OK | GAME | 
 | Mikko Viilos | IIT14S1 | 05-04-2016 | NET + CODE? + TEST | OK | SDN |
 | Martikainen Sergey | TTV15S6 | 04-04-2016 | CYB + TEST + NET  | OK | SDN |
-| Toivo Veikko Mustonen | IIO13S1 | 01-03-2016 | EMB + DB + BE + CODE | OK | EMB |
-| Janne Kuukkanen | IIO13S1 | 29-03-2016 | GM + DB + W + MOB | OK | BACKEND |
+| Toivo Veikko Mustonen | IIO13S1 | 01-03-2016 | EMB + DB + BE + CODE | OK | EMB + DB  |
+| Janne Kuukkanen | IIO13S1 | 29-03-2016 | GM + DB + W + MOB | OK | BACKEND + AMAZON |
 | Pöyhönen Jaakko  |TVT15V3 | 05-04-2016 | GAME + CODE | OK | AMAZON |
 | Pohjola Ville | IIT14S2 | 08-04-2016 | SER + CODE + DB | OK | AMAZON | 
 | Laakso Visa | IIT14S2 | 08-04-2016 | CYB + SER + CODE +DB | OK | AMAZON + DB |
