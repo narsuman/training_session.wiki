@@ -1,7 +1,7 @@
 | Nimi | Kurssi | Haastateltu | Kiinnostuksen kohteet | Status |
 |:----:|:----:|:----:|:----:|:----:| 
 | Sami Autio | IIO14S1 | 01-04-2016 | DB! + BE + ZOO + CODE | OK |
-| Lauri Mäkinen | IIO14S1 | 01-04-2016 | EMB + BE + DB + SOME |
+| Lauri Mäkinen | IIO14S1 | 01-04-2016 | EMB + BE + DB + SOME | OK |
 | Olli Nissinen | IIO14S1 |  04-04-2016 | CODE +  | OK |
 | Aleksi Vuorela | IIO14S1 | 01-04-2016 | GAME + CODE |
 | Ruben Laube-Pohto | IIO14S2 | 01-04-2016 | FRONT + WEB + TEST + CODE + TEST | OK |
