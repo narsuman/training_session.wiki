@@ -20,12 +20,12 @@
 | Juho Nissi | IIO14S2 | 06-04-2016 | GAME + EMB? + CODE + TEST + VID | OK | BACKEND |
 | Aleksi Vuorela | IIO14S1 | 01-04-2016 | GAME + CODE | OK | GAME |
 | Ari Aittomäki | IDM14S1 | 06-04-2016 | WEB + DB | OK | WEB |
+| Vesa Kivistö | IIO14S2 | 04-04-2016 | CODE + EMB + AUT |
 
 Listalla...
 
 | Nimi | Kurssi | Haastateltu | Kiinnostuksen kohteet | Status |
 |:----:|:----:|:----:|:----:|:----:| 
-| Vesa Kivistö | IIO14S2 | 04-04-2016 | CODE + EMB + AUT |
 | Juha Matti Kokkonen | IIO14S2 | 04-04-2016 | DB + WEB + GAME |
 | Timo Saukonoja | IIO14S2 | 29-03-2016 | W + DB + UI + MOB |
 | Antti Mäkelä | IIO14S2 | 04-04-2016 | GAME + EMB  |
