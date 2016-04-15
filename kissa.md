@@ -20,7 +20,7 @@
 | Juho Nissi | IIO14S2 | 06-04-2016 | GAME + EMB? + CODE + TEST + VID | OK | BACKEND |
 | Aleksi Vuorela | IIO14S1 | 01-04-2016 | GAME + CODE | OK | GAME |
 | Ari Aittomäki | IDM14S1 | 06-04-2016 | WEB + DB | OK | WEB |
-| Vesa Kivistö | IIO14S2 | 04-04-2016 | CODE + EMB + AUT |
+| Vesa Kivistö | IIO14S2 | 04-04-2016 | CODE + EMB + AUT | AUT |
 
 Listalla...
 
